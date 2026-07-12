@@ -116,7 +116,7 @@ Main Tables
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/LostFoundManagementSystem.git
+git clone https://github.com/fardeenakmal/LostFoundManagementSystem.git
 ```
 
 ---
@@ -181,25 +181,7 @@ http://localhost:8080/LostFoundManagementSystem/
 
 ---
 
-# 📸 Screenshots
 
-Add screenshots here.
-
-Example:
-
-```
-screenshots/
-│
-├── login.png
-├── register.png
-├── dashboard.png
-├── report-lost.png
-├── report-found.png
-├── search.png
-└── reports.png
-```
-
----
 
 # 🔄 Workflow
 
