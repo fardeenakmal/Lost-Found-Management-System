@@ -180,9 +180,49 @@ http://localhost:8080/LostFoundManagementSystem/
 ```
 
 ---
+# 📸 Screenshots
 
+## 🔑 Login Page
 
+![Login Page](src/main/screenshots/login.png)
 
+---
+
+## 📝 Registration Page
+
+![Registration Page](src/main/screenshots/register.png)
+
+---
+
+## 📊 Dashboard
+
+![Dashboard](src/main/screenshots/dashboard.png)
+
+---
+
+## 🎒 Report Lost Item
+
+![Report Lost Item](src/main/screenshots/report-lost.png)
+
+---
+
+## 📦 Report Found Item
+
+![Report Found Item](src/main/screenshots/report-found.png)
+
+---
+
+## 🔍 Search Items
+
+![Search Items](src/main/screenshots/search.png)
+
+---
+
+## 📋 View Reports
+
+![View Reports](src/main/screenshots/reports.png)
+
+---
 # 🔄 Workflow
 
 ```
