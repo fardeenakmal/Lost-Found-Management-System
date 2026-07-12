@@ -1,0 +1,38 @@
+package com.lostfound.servlet;
+
+import java.io.IOException;
+
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.*;
+
+import com.lostfound.dao.ItemDAO;
+
+@WebServlet("/ClaimServlet")
+public class ClaimServlet extends HttpServlet {
+
+    private static final long serialVersionUID = 1L;
+
+    protected void doGet(HttpServletRequest request,
+            HttpServletResponse response)
+            throws ServletException, IOException {
+
+        int id = Integer.parseInt(request.getParameter("id"));
+
+        ItemDAO dao = new ItemDAO();
+
+        boolean status = dao.markAsClaimed(id);
+
+        if (status) {
+
+            response.sendRedirect("ViewReportsServlet?msg=claimed");
+
+        } else {
+
+            response.sendRedirect("ViewReportsServlet?msg=error");
+
+        }
+
+    }
+
+}
